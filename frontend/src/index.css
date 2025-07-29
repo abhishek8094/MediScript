@@ -2,6 +2,7 @@
 
 :root{
   --primary:#5f6fff;
+  
 }
 
 .bg-primary{
@@ -10,4 +11,8 @@
 
 .active hr {
   @apply block;
+}
+
+::-webkit-scrollbar {
+  @apply hidden
 }
