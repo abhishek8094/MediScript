@@ -9,6 +9,7 @@ import MyProfile from "./pages/MyProfile.jsx";
 import MyAppointments from "./pages/MyAppointments.jsx";
 import Navbar from "./components/Navbar.jsx";
 import Appointment from "./pages/Appointment.jsx";
+import Footer from "./components/Footer.jsx";
 
 const App = () => {
   return (
@@ -26,6 +27,7 @@ const App = () => {
          <Route path="/appointment/:docId" element={<Appointment/>} />
         <Route path="*" element={<div>Page Not Found</div>} />
       </Routes>
+      <Footer/>
     </div>
   );
 };
